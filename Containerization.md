@@ -2,7 +2,12 @@
 Containerization strategy used to modularly deploy _Rime_ to CentOS.
 ### Basic Docker Setup
 Docker is native to Linux, but can be run through Windows via the WSL feature.
-1. 
+ * Windows
+   - [WSL2](https://docs.docker.com/docker-for-windows/wsl-tech-preview/) (Ideal experience but requires 'beta' version of Windows 10 as of 11/13/2019)
+   - [Docker Desktop](https://docs.docker.com/docker-for-windows/install/) (Should work fine for our intentions)
+ * Linux
+   - [Ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
+   - [CentOS](https://docs.docker.com/install/linux/docker-ce/centos/)
 
 ### Docker information
 [JFDI Guide](https://cloudconfusion.co.uk/JFDI-guide-to-docker) (Goes over the basics of Docker)
