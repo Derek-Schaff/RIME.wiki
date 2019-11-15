@@ -6,7 +6,7 @@ Basic idea for CETB ESDR records is to increase the spatial resolution up to 3.1
 Early requirements for Calibrated, Enhanced-Resolution Brightness Temperature (CETB) Earth System Data Record (ESDR), copied from Mary Jo Brodzik's GitHub link above:
 > • Our output file definition will be acceptable for NSIDC DAAC to easily ingest our data set into ECS. <br />
  • We aim to keep file size maximum of 1 GB (larger files are allowed, but network speeds still aren't what they should be). <br />
- • We will follow netCDF-CF 1.6 conventions for all but the requirement that puts the lat/lon arrays into the file.
+ • We will follow netCDF-CF 1.6 conventions for all but the requirement that puts the lat/lon arrays into the file. <br />
  • Our output files will pass CF-compliance-checking for all but the lat/lon arrays. We will use Ed Armstrong's tool at JPL for compliance-checking. <br />
  • Each CETB file will contain 1 TB array variable, with associated ancillary variables according to gridding technique (1 TB grid per file). We may have a practical limit on the number of ancillary variables to include, limited by maximum file size. <br />
  • Each CETB file of the same type (projection, GRD, SIR, BGI) will contain the same file-level metadata. <br />
